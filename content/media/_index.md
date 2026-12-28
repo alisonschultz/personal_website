@@ -28,6 +28,7 @@ description: "Interviews, op-eds, podcasts, and coverage of Alison Schultz's res
 ## Coverage of my research
 
 - [Africa Loses $20.9B a Year to Tax Abuse, Four Times What Data Sharing Has Identified Since 2009](https://www.ecofinagency.com/news/2611-61204-africa-loses-20-9b-a-year-to-tax-abuse-four-times-what-data-sharing-has-identified-since-2009). *Ecofin Agency*, 26 Nov 2026.
+- [UN-Verhandlungen in Kenia: Steueroasen austrocknen](https://taz.de/UN-Verhandlungen-in-Kenia/!6234345/). *taz*, 11 Dec 2026.
 - [14 à 24 milliards d'euros perdus chaque année : comment les multinationales évitent l'impôt en France](https://bonpote.com/14-a-24-milliards-deuros-perdus-chaque-annee-comment-les-multinationales-evitent-limpot-en-france/). *Bon Pote*, 18 Dec 2026.
 - [Multinationals' tax avoidance costs Nigeria N3.85tn – Report](https://dailytrust.com/multinationals-tax-avoidance-costs-nigeria-n3-85tn-report/). *Daily Trust*, 23 Dec 2026.
 - [Was Trumps Steuerpolitik Europa kostet](https://www.zdf.de/play/magazine/heute-in-europa-1-100/was-trumps-steuerpolitik-europa-kostet-100). ZDF *heute – in Europa*, 3 Nov 2026.
