@@ -16,7 +16,7 @@ description: "Interviews, op-eds, podcasts, and coverage of Alison Schultz's res
 
 ## Op-eds
 
-- [Globale Steuerreform: 100 Jahre Gewinnverschiebung sind genug](https://table.media/esg/standpunkt/globale-steuerreform-100-jahre-gewinnverschiebung-sind-genug). *Table.Briefings* (ESG.Table), Dec 2026. Also [in English](https://table.media/en/esg/opinion/global-tax-reform-100-years-of-profit-shifting-is-enough).
+- [Globale Steuerreform: 100 Jahre Gewinnverschiebung sind genug](https://table.media/esg/standpunkt/globale-steuerreform-100-jahre-gewinnverschiebung-sind-genug). *Table.Briefings* (ESG.Table), 11 Dec 2026. [PDF](Table_Standpunkt_Gewinnverschiebung.pdf). Also [in English](https://table.media/en/esg/opinion/global-tax-reform-100-years-of-profit-shifting-is-enough).
 - [The Century-Old Legal Fiction Costing America $35.5 Billion a Year](https://www.commondreams.org/opinion/corporate-tax-legal-fiction). *Common Dreams*, 18 Aug 2026. With Bemnet Agata.
 
 ## Podcasts
