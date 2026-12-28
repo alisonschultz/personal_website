@@ -1,6 +1,6 @@
 ---
 title: "Media"
-description: "Interviews, op-eds, and coverage of Alison Schultz's research."
+description: "Interviews, op-eds, podcasts, and coverage of Alison Schultz's research."
 ---
 
 ## Interviews
@@ -14,8 +14,24 @@ description: "Interviews, op-eds, and coverage of Alison Schultz's research."
 - [Alison Schultz: „Ich investiere in Kohle, weil ich das muss"](https://www.mannheimer-morgen.de/wirtschaft_artikel,-wirtschaft-alison-schultz-ich-investiere-in-kohle-weil-ich-das-muss-_arid,1872052.html). *Mannheimer Morgen*, 21 Oct 2021.
 - [Ich investiere in Kohle. Weil ich muss](https://background.tagesspiegel.de/sustainable-finance/ich-investiere-in-kohle-weil-ich-muss). *Tagesspiegel Background*, 19 Aug 2021.
 
+## Op-eds
+
+- [Globale Steuerreform: 100 Jahre Gewinnverschiebung sind genug](https://table.media/esg/standpunkt/globale-steuerreform-100-jahre-gewinnverschiebung-sind-genug). *Table.Briefings* (ESG.Table), Dec 2026. Also [in English](https://table.media/en/esg/opinion/global-tax-reform-100-years-of-profit-shifting-is-enough).
+- [The Century-Old Legal Fiction Costing America $35.5 Billion a Year](https://www.commondreams.org/opinion/corporate-tax-legal-fiction). *Common Dreams*, 18 Aug 2026. With Bemnet Agata.
+
+## Podcasts
+
+- [Modernising the global tax system](https://podcasts.taxjustice.net/episode/166-modernising-the-global-tax-system/). The Taxcast #166, 6 Oct 2026.
+- [US "r" Us or tax sovereignty?](https://podcasts.taxjustice.net/episode/159-us-r-us-or-tax-sovereignty/). The Taxcast #159, 29 Nov 2025.
+- [$6.2 million banana](https://podcasts.taxjustice.net/episode/149-6-2-million-banana/). The Taxcast #149, 18 Dec 2024.
+
 ## Coverage of my research
 
+- [Africa Loses $20.9B a Year to Tax Abuse, Four Times What Data Sharing Has Identified Since 2009](https://www.ecofinagency.com/news/2611-61204-africa-loses-20-9b-a-year-to-tax-abuse-four-times-what-data-sharing-has-identified-since-2009). *Ecofin Agency*, 26 Nov 2026.
+- [14 à 24 milliards d'euros perdus chaque année : comment les multinationales évitent l'impôt en France](https://bonpote.com/14-a-24-milliards-deuros-perdus-chaque-annee-comment-les-multinationales-evitent-limpot-en-france/). *Bon Pote*, 18 Dec 2026.
+- [Multinationals' tax avoidance costs Nigeria N3.85tn – Report](https://dailytrust.com/multinationals-tax-avoidance-costs-nigeria-n3-85tn-report/). *Daily Trust*, 23 Dec 2026.
+- [Was Trumps Steuerpolitik Europa kostet](https://www.zdf.de/play/magazine/heute-in-europa-1-100/was-trumps-steuerpolitik-europa-kostet-100). ZDF *heute – in Europa*, 3 Nov 2026.
+- [The Guardian view on global corporate tax: a $500bn prize that states must seize](https://www.theguardian.com/commentisfree/2026/aug/02/the-guardian-view-on-global-corporate-tax-a-500bn-prize-that-states-must-seize). *The Guardian* (editorial), 2 Aug 2026.
 - [A European tax on the super-rich could bring in over €200 billion a year](https://www.lemonde.fr/en/economy/article/2023/09/20/a-european-tax-on-the-super-rich-could-bring-in-over-200-billion-a-year_6137895_19.html). *Le Monde*, 20 Sep 2023.
 - [Tax Justice Network Suggests an EU Wealth Tax Similar to Spain's](https://www.taxnotes.com/featured-news/tax-justice-network-suggests-eu-wealth-tax-similar-spains/2023/09/20/7hcmr). *Tax Notes*, 21 Sep 2023.
 - [Denkfabrik kritisiert grüne Zertifikate](https://background.tagesspiegel.de/sustainable-finance/denkfabrik-kritisiert-gruene-zertifikate). *Tagesspiegel Background*, 2 Nov 2023.

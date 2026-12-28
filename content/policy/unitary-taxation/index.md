@@ -52,3 +52,10 @@ With a UN Framework Convention on International Tax Cooperation in sight, the wo
 We find that countries altogether would collect around US$500 billion more in corporate tax each year – 24% more from multinational corporations – without raising tax rates. Almost every country gains. Beyond the headline number, the report examines the design choices that determine how the gains are shared: treating resource rights as prior to taxing rights (without which low-income countries gain 35% less), measuring sales at destination rather than origin (which raises low-income countries' gains by more than 40%), the choice of apportionment formula, and the effect of cross-border loss consolidation. It also shows that the small number of likely losers – corporate tax havens and "headquarters-bias" countries – could preserve their current revenues simply by applying ordinary tax rates to the smaller profit base they would keep.
 
 The [methodology note](Unitary_Taxation_Methodology_Note.pdf) documents the data and estimation approach in detail, and all code and non-confidential data are available in the [replication package](https://github.com/Tax-Justice-Network/unitary-taxation).
+
+---
+
+##### Coverage
+
+- *The Guardian* (editorial), 2 Aug 2026. [The Guardian view on global corporate tax: a $500bn prize that states must seize](https://www.theguardian.com/commentisfree/2026/aug/02/the-guardian-view-on-global-corporate-tax-a-500bn-prize-that-states-must-seize).
+- *Bon Pote*, 18 Dec 2026. [14 à 24 milliards d'euros perdus chaque année : comment les multinationales évitent l'impôt en France](https://bonpote.com/14-a-24-milliards-deuros-perdus-chaque-annee-comment-les-multinationales-evitent-limpot-en-france/).
